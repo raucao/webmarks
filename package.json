@@ -3,7 +3,7 @@
   "version": "1.0.0-beta.6",
   "description": "remoteStorage-enabled bookmarking app",
   "repository": "https://github.com/skddc/webmarks",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "author": "Sebastian Kippe <sebastian@kip.pe>",
   "private": true,
   "directories": {
